@@ -1,6 +1,6 @@
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />5566
+    <NuxtWelcome />556677
   </div>
 </template>
